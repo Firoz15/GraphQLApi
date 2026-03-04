@@ -1,3 +1,5 @@
+// https://www.c-sharpcorner.com/article/working-with-graphql-api-in-net-8-using-hotchocolate/
+
 using GraphQLApi;
 
 var builder = WebApplication.CreateBuilder(args);
